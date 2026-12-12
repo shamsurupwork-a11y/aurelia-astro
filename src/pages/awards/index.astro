@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+import { awards } from '../../data/site.js';
+---
+<Layout title="Awards" description="Over 110 international awards for packaging and brand identity design by Aurelia Studio.">
+  <PageHero title="Awards" intro="More than 110 international awards for packaging and brand identity." />
+  <section class="section"><div class="wrap"><ul class="list">
+    {awards.map(([t, y, o]) => <li><span>{y}</span><strong>{t}</strong><em>{o}</em></li>)}
+  </ul></div></section>
+</Layout>

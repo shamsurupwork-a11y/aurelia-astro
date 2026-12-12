@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+import Testimonials from '../../components/Testimonials.astro';
+import { clients } from '../../data/site.js';
+---
+<Layout title="Clients" description="The brands that trust Aurelia Studio with their identity and packaging.">
+  <PageHero title="Clients" intro="Long relationships with brands that care about how they look and feel." />
+  <section class="section"><div class="wrap grid4 clients">{clients.map((c) => <div>{c}</div>)}</div></section>
+  <Testimonials />
+</Layout>

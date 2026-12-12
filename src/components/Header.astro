@@ -1,0 +1,15 @@
+---
+import { nav } from '../data/site.js';
+const path = Astro.url.pathname;
+---
+<header class="header">
+  <div class="wrap bar">
+    <a class="logo" href="/" aria-label="Aurelia Studio home"><span class="dot"></span>Aurelia</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Main">
+      {nav.map(([label, href]) => (
+        <a href={href} aria-current={(href === '/' ? path === '/' : path.startsWith(href)) ? 'page' : undefined}>{label}</a>
+      ))}
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,19 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+import Stats from '../../components/Stats.astro';
+import Cta from '../../components/Cta.astro';
+---
+<Layout title="About Us" description="Learn about Aurelia Studio, a branding and packaging design team with more than 25 years of experience.">
+  <PageHero title="About us" intro="A small, senior team that cares about every detail of a brand." />
+  <section class="section"><div class="wrap grid2">
+    <img class="rounded" src="/images/p7.svg" alt="Abstract artwork representing the Aurelia Studio design process" width="800" height="1000" loading="lazy" />
+    <div class="prose">
+      <h2>Design with people in mind</h2>
+      <p>For over 25 years we have designed with the person who will choose, use and keep the product in mind. We believe good design is clear, honest and a little surprising.</p>
+      <p>We work with food, beauty, hospitality and drinks brands in 19 countries. Our process starts with listening, moves through strategy and ends with details you can hold.</p>
+    </div>
+  </div></section>
+  <Stats />
+  <Cta />
+</Layout>

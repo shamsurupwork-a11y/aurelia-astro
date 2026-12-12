@@ -1,0 +1,6 @@
+---
+import { stats } from '../data/site.js';
+---
+<section class="stats"><div class="wrap grid4">
+  {stats.map(([n, l]) => <div><strong>{n}</strong><span>{l}</span></div>)}
+</div></section>

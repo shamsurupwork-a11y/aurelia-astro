@@ -1,0 +1,24 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+import { site } from '../../data/site.js';
+---
+<Layout title="Contact Us" description="Contact Aurelia Studio to talk about your branding or packaging project.">
+  <PageHero title="Contact us" intro="Tell us about your project and we will reply within two working days." />
+  <section class="section"><div class="wrap grid2">
+    <div class="prose">
+      <h2>Studio</h2>
+      <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p>{site.phone}</p><p>{site.address}</p>
+    </div>
+    <form class="form" action={`mailto:${site.email}`} method="post" enctype="text/plain">
+      <label>Name<input name="name" required autocomplete="name" /></label>
+      <label>Email<input name="email" type="email" required autocomplete="email" /></label>
+      <label>Service
+        <select name="service"><option>Brand strategy and identity</option><option>Packaging design</option><option>Brand experience</option><option>Not sure yet</option></select>
+      </label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+  </div></section>
+</Layout>

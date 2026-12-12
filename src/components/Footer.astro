@@ -1,0 +1,13 @@
+---
+import { nav, site } from '../data/site.js';
+---
+<footer class="footer">
+  <div class="wrap">
+    <p class="big">Make your brand impossible to ignore.</p>
+    <div class="cols">
+      <div><h3>Contact</h3><a href={`mailto:${site.email}`}>{site.email}</a><p>{site.phone}</p><p>{site.address}</p></div>
+      <div><h3>Pages</h3>{nav.map(([l, h]) => <a href={h}>{l}</a>)}</div>
+    </div>
+    <p class="small">© 2026 Aurelia Studio. Practice website, all content is placeholder.</p>
+  </div>
+</footer>

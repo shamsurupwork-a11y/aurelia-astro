@@ -1,0 +1,12 @@
+---
+const { items } = Astro.props;
+---
+<div class="grid3">
+  {items.map(([t, cat, date, text, img]) => (
+    <article class="card">
+      <div class="thumb wide"><img src={`/images/${img}.svg`} alt={`Illustration for the article ${t}`} width="800" height="1000" loading="lazy" /></div>
+      <p class="meta">{cat} · {date}</p>
+      <h3>{t}</h3><p>{text}</p>
+    </article>
+  ))}
+</div>

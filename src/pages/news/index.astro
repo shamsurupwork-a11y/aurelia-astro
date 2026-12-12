@@ -1,0 +1,10 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+import NewsList from '../../components/NewsList.astro';
+import { news } from '../../data/site.js';
+---
+<Layout title="News" description="Studio news, awards and design insights from Aurelia Studio.">
+  <PageHero title="News" intro="Studio updates, awards and what we are learning." />
+  <section class="section"><div class="wrap"><NewsList items={news} /></div></section>
+</Layout>

@@ -1,0 +1,12 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import Cta from '../../components/Cta.astro';
+import { projects } from '../../data/site.js';
+---
+<Layout title="Portfolio" description="Browse branding and packaging projects by Aurelia Studio, from coffee and cosmetics to olive oil and spirits.">
+  <PageHero title="Portfolio" intro="A selection of branding and packaging projects from the last few years." />
+  <section class="section"><div class="wrap"><div class="grid3">{projects.map((p) => <ProjectCard p={p} />)}</div></div></section>
+  <Cta />
+</Layout>

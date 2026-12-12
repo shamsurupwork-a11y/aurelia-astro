@@ -1,0 +1,13 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+import Cta from '../../components/Cta.astro';
+import { services } from '../../data/site.js';
+---
+<Layout title="Services" description="Brand strategy, brand identity, packaging design and brand experience from Aurelia Studio.">
+  <PageHero title="Services" intro="We design the whole story, from the idea behind a brand to the box in a customer's hands." />
+  <section class="section"><div class="wrap grid2">
+    {services.map(([t, d]) => <div class="svc big"><h2>{t}</h2><p>{d}</p></div>)}
+  </div></section>
+  <Cta />
+</Layout>

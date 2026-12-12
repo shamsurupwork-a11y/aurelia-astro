@@ -1,0 +1,8 @@
+---
+const { p } = Astro.props;
+---
+<a class="card" href="/portfolio/">
+  <div class="thumb"><img src={p.img} alt={p.alt} width="800" height="1000" loading="lazy" /></div>
+  <h3>{p.title}</h3>
+  <p>{p.client} · {p.cat}</p>
+</a>

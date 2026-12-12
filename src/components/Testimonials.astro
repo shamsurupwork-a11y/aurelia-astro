@@ -1,0 +1,11 @@
+---
+import { testimonials } from '../data/site.js';
+---
+<section class="section"><div class="wrap">
+  <h2>What clients say</h2>
+  <div class="grid3" style="margin-top:2rem">
+    {testimonials.map(([h, q, n, c]) => (
+      <figure class="quote"><h3>{h}</h3><blockquote>{q}</blockquote><figcaption>{n}, {c}</figcaption></figure>
+    ))}
+  </div>
+</div></section>
